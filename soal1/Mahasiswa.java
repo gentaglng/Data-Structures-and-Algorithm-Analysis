@@ -1,3 +1,5 @@
+package soal1;
+
 public class Mahasiswa {
 
     // atribut mahasiswa
